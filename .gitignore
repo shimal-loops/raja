@@ -22,3 +22,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# User upload data — never commit customer portraits or results
+uploads/*
+!uploads/.gitkeep
