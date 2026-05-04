@@ -258,7 +258,7 @@ const LandingPage: React.FC<LandingPageProps> = ({ jewelryItems }) => {
                                 type="button"
                                 onClick={() => { if (!customJewelry) setCustomJewelry({ base64: '', previewUrl: '', name: 'Custom' }); setSelectedJewelry(null); }}
                                 disabled={!activeCategory}
-                                className={`w-full py-2.5 text-[10px] md:text-xs font-black tracking-[0.2em] uppercase transition-all rounded-xl border flex items-center justify-center gap-2 ${!activeCategory ? 'bg-slate-50 text-slate-500 border-slate-100 cursor-not-allowed opacity-60' : customJewelry ? 'bg-[#D4AF37] text-white border-[#D4AF37] shadow-lg' : 'bg-slate-200 text-slate-600 border-transparent hover:bg-slate-300'}`}
+                                className={`w-full py-2.5 text-[10px] md:text-xs font-black tracking-[0.2em] uppercase transition-all rounded-xl border flex items-center justify-center gap-2 ${!activeCategory ? 'bg-slate-50 text-slate-500 border-slate-100 cursor-not-allowed opacity-60' : customJewelry ? 'bg-[#8b5cf6] text-white border-[#8b5cf6] shadow-lg' : 'bg-slate-200 text-slate-600 border-transparent hover:bg-slate-300'}`}
                             >
                                 {!activeCategory ? 'Select Category First' : 'Upload Private Asset'}
                             </button>
@@ -461,8 +461,8 @@ const LandingPage: React.FC<LandingPageProps> = ({ jewelryItems }) => {
                 <div className="absolute inset-0 bg-black/50 backdrop-blur-sm" />
                 <div className="relative bg-white rounded-3xl shadow-2xl w-full max-w-sm p-8 animate-in fade-in zoom-in-95 duration-300">
                     <div className="flex items-center gap-3 mb-5">
-                        <div className="w-10 h-10 rounded-2xl bg-amber-100 flex items-center justify-center shrink-0">
-                            <svg className="w-5 h-5 text-amber-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <div className="w-10 h-10 rounded-2xl bg-purple-100 flex items-center justify-center shrink-0">
+                            <svg className="w-5 h-5 text-purple-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 9v2m0 4h.01M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z" />
                             </svg>
                         </div>
@@ -479,7 +479,7 @@ const LandingPage: React.FC<LandingPageProps> = ({ jewelryItems }) => {
                             'Visit our store for an accurate fitting.',
                         ].map((pt, i) => (
                             <li key={i} className="flex items-start gap-2.5 text-sm text-slate-600 leading-relaxed">
-                                <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-amber-400 shrink-0" />
+                                <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-purple-400 shrink-0" />
                                 {pt}
                             </li>
                         ))}
