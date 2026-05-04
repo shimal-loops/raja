@@ -1,5 +1,6 @@
 
 import React, { useState } from 'react';
+import ReactDOM from 'react-dom';
 import { ImageData } from '../types';
 import CameraView from './CameraView';
 
@@ -157,12 +158,13 @@ const ImageUploadCard: React.FC<ImageUploadCardProps> = ({
         )}
       </div>
 
-      {isCameraOpen && (
+      {isCameraOpen && ReactDOM.createPortal(
         <CameraView
           onCapture={handleCameraCapture}
           onClose={() => setIsCameraOpen(false)}
           category={label}
-        />
+        />,
+        document.body
       )}
     </div>
   );
